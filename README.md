@@ -92,21 +92,20 @@
 </div>
 
 ---
-
 ## 📈 GitHub Activity Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Malavika-2306&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://gitshine.com/graph?username=Malavika-2306&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
-
----
-
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Malavika-2306&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%"/>
+<img src="https://gitshine.com/trophy?username=Malavika-2306&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub Trophies"/>
+
+</div>
+
 
 </
