@@ -70,18 +70,16 @@
 | [DSA-practice](https://github.com/Malavika-2306/DSA-practice) | Data Structures & Algorithms in Java |
 
 ---
-
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Malavika-2306&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img src="./profile/stats.svg" width="49%" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Malavika-2306&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="./profile/top-langs.svg" width="49%" alt="Top Languages"/>
 
 </div>
 
----
 
 ## 🔥 GitHub Contribution Streak
 
